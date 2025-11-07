@@ -1,0 +1,4 @@
+rootProject.name = 'CodeWave'
+
+include 'bookmark-service'
+include 'eureka-server'
